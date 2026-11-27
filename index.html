@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Obsługa informatyczna firm Jelenia Góra - sieci, monitoring CCTV, serwis | BOOSTNET</title>
+<meta name="description" content="BOOSTNET Usługi Informatyczne: obsługa informatyczna firm, sieci LAN/WiFi/VPN, monitoring CCTV, serwis komputerów i pomoc zdalna. Jeżów Sudecki k. Jeleniej Góry.">
+<meta property="og:title" content="BOOSTNET - obsługa informatyczna firm w Jeleniej Górze">
+<meta property="og:description" content="Sieci, monitoring CCTV, serwery i serwis komputerów. Na miejscu i zdalnie.">
+<meta property="og:image" content="img/hero-1280.webp">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-tel-720.webp" imagesrcset="img/hero-tel-720.webp 720w, img/hero-tel-1080.webp 1080w" imagesizes="100vw" media="(max-width: 700px)">
+<link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width: 701px)">
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Archivo;font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-ext-wdth-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--cyan:#00CAFD;--blue:#00A8FF;--deep:#0071C1;--ink:#16181B;--black:#0A0C0F;--gray:#F1F4F7;--line:#DDE3E9;--muted:#5A626C;--w:1240px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px);font-stretch:92%}
+h3{font-size:21px}
+p{margin:0}
+.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:12px;font:700 17px/1 Archivo,sans-serif;text-decoration:none;padding:17px 24px;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+.btn-cyan{background:var(--cyan);color:var(--black)}
+.btn-cyan:hover{background:#fff}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff;clip-path:none}
+.btn-line:hover{background:#fff;color:var(--black)}
+.btn svg{flex:none}
+/* znak sygnalu z logo */
+.syg{display:inline-block;width:26px;height:22px;flex:none}
+.syg circle{fill:currentColor}
+.syg path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+
+/* pasek gorny jak w obecnej stronie */
+.top{background:var(--black);color:#C9D1D9;font-size:14.5px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px}
+.top a{text-decoration:none;color:#fff}
+.top a:hover{color:var(--cyan)}
+.top .zdalna{display:flex;align-items:center;gap:14px}
+.top .zdalna b{color:var(--cyan);font-weight:600}
+.top .kont{display:flex;gap:22px}
+.top .zdalna a{border:1px solid #2C333B;padding:5px 10px}
+.top .zdalna a:hover{border-color:var(--cyan)}
+
+header.nag{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.nag .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px}
+.logo{display:block;width:210px;flex:none}
+.logo svg{width:100%;height:auto;display:block}
+nav.menu ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
+nav.menu a{display:block;text-decoration:none;font-weight:600;font-size:15.5px;padding:10px 12px;position:relative}
+nav.menu a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:3px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav.menu a:hover::after,nav.menu a[aria-current]::after{transform:scaleX(1)}
+.nag .tel{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;white-space:nowrap}
+.nag .tel .syg{color:var(--blue)}
+.burger{display:none;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
+.burger span{display:block;height:3px;background:var(--ink);margin:5px 0;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;color:#fff;background:#06090D;min-height:calc(100svh - 128px);display:flex;align-items:center;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:68% 45%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,12,.94) 0%,rgba(5,8,12,.82) 38%,rgba(5,8,12,.35) 72%,rgba(5,8,12,.15) 100%);z-index:1}
+.hero .fale{position:absolute;z-index:1;right:-140px;top:50%;width:min(880px,70vw);transform:translateY(-50%);color:var(--cyan);opacity:.55;pointer-events:none}
+.hero .fale path{fill:none;stroke:currentColor;stroke-linecap:round}
+.hero .fale .p1{stroke-width:3;opacity:.9}.hero .fale .p2{stroke-width:2.5;opacity:.6}.hero .fale .p3{stroke-width:2;opacity:.38}.hero .fale .p4{stroke-width:1.5;opacity:.22}
+@media (prefers-reduced-motion:no-preference){.hero .fale path{animation:puls 4.8s ease-in-out infinite}.hero .fale .p2{animation-delay:.4s}.hero .fale .p3{animation-delay:.8s}.hero .fale .p4{animation-delay:1.2s}}
+@keyframes puls{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35}}
+.hero .wrap{position:relative;z-index:2;padding:72px 0 80px}
+.hero h1{font-size:clamp(36px,5.6vw,74px);font-stretch:90%;max-width:15ch}
+.hero h1 span{display:block;font-size:.5em;font-weight:600;font-stretch:100%;color:var(--cyan);margin-top:16px;letter-spacing:0;max-width:26ch;line-height:1.2}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);color:#D7DEE5;max-width:54ch;margin-top:24px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .obszar{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);max-width:640px;font-size:15px;color:#AEB8C2}
+.hero .obszar b{color:#fff;font-weight:600}
+
+/* uslugi */
+.sekcja{padding:clamp(64px,9vw,112px) 0}
+.naglowek{display:grid;grid-template-columns:1fr minmax(0,460px);gap:24px 60px;align-items:end;margin-bottom:46px}
+.naglowek p{color:var(--muted);font-size:18px}
+.naglowek h2 .syg{width:44px;height:36px;color:var(--blue);vertical-align:-2px;margin-left:10px}
+.kafle{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kafel{background:var(--black);color:#fff;padding:30px 28px 28px;position:relative;overflow:hidden;min-height:250px;display:flex;flex-direction:column;transition:transform .25s}
+.kafel:hover{transform:translateY(-4px)}
+.kafel::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--cyan);transform:scaleX(.18);transform-origin:left;transition:transform .35s}
+.kafel:hover::after{transform:scaleX(1)}
+.kafel .nr{font:italic 800 15px/1 Archivo,sans-serif;color:var(--cyan);display:flex;align-items:center;gap:10px;margin-bottom:26px}
+.kafel .nr .syg{width:22px;height:18px}
+.kafel h3{margin-bottom:12px}
+.kafel p{color:#B9C2CB;font-size:16px}
+.kafel ul{margin:14px 0 0;padding:0;list-style:none;color:#B9C2CB;font-size:15.5px}
+.kafel li{padding-left:18px;position:relative;margin:4px 0}
+.kafel li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--cyan)}
+.kafel.duzy,.kafel.szer{grid-column:span 2}
+.kafel.duzy{background:linear-gradient(120deg,#0A0C0F 55%,#0B2333)}
+.kafel.duzy h3{font-size:clamp(24px,2.4vw,32px)}
+.kafel.duzy p{max-width:56ch;font-size:17px}
+.nie{margin-top:22px;font-size:15px;color:var(--muted)}
+
+/* pomoc zdalna - pas w kolorze z obecnej strony */
+.zdalnie{background:var(--blue);color:var(--black);position:relative;overflow:hidden}
+.zdalnie .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px 70px;align-items:center;padding:clamp(56px,7vw,88px) 0}
+.zdalnie h2{color:var(--black)}
+.zdalnie p{font-size:18px;margin-top:18px;max-width:52ch}
+.kroki{display:grid;gap:12px;counter-reset:k}
+.krok{background:#fff;padding:20px 22px 20px 70px;position:relative;font-size:16.5px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.krok::before{counter-increment:k;content:counter(k);position:absolute;left:22px;top:18px;font:italic 800 30px/1 Archivo,sans-serif;color:var(--blue)}
+.krok b{display:block;font-size:18px}
+.krok a{font-weight:700}
+.zdalnie .fale2{position:absolute;right:-60px;bottom:-120px;width:520px;color:#fff;opacity:.22;pointer-events:none}
+.zdalnie .fale2 path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+
+/* realizacje */
+.realizacje{background:var(--gray)}
+.tor{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;cursor:grab;scrollbar-width:thin;scrollbar-color:var(--blue) transparent;-webkit-overflow-scrolling:touch}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor::-webkit-scrollbar{height:6px}.tor::-webkit-scrollbar-thumb{background:var(--blue)}
+.karta{flex:0 0 min(400px,82vw);scroll-snap-align:start;background:#fff;user-select:none}
+.karta .fot{aspect-ratio:4/3;overflow:hidden;background:#dfe5ea}
+.karta img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.karta .opis{padding:20px 22px 24px;border-top:4px solid var(--cyan)}
+.karta .gdzie{font-size:14.5px;color:var(--muted);margin-top:8px}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border:2px solid var(--ink);background:#fff;cursor:pointer;display:grid;place-items:center}
+.strzalki button:hover{background:var(--ink);color:#fff}
+.strzalki svg{width:20px;height:20px}
+.referencje{margin-top:46px;display:grid;grid-template-columns:220px 1fr;gap:20px 40px;align-items:start}
+.referencje h3{font-size:19px}
+.referencje ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.referencje li{background:#fff;border:1px solid var(--line);padding:9px 14px;font-size:15px;font-weight:600}
+
+/* zespol i certyfikaty */
+.ludzie{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.osoby{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--ink)}
+.osoba{padding:20px 18px 20px 0;border-bottom:1px solid var(--line)}
+.osoba:nth-child(odd){padding-right:24px}
+.osoba b{display:block;font-size:18px}
+.osoba span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.sprzet{margin-top:30px}
+.sprzet p{color:var(--muted);font-size:16px;margin-bottom:12px}
+.marki{display:flex;flex-wrap:wrap;gap:8px}
+.marki span{font:italic 800 17px/1 Archivo,sans-serif;padding:11px 16px;background:var(--gray);letter-spacing:.01em}
+.cert{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:28px}
+.cert figure{margin:0;background:var(--gray);padding:12px}
+.cert img{width:100%;height:auto}
+.cert figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.tekst p+p{margin-top:16px}
+.tekst p{font-size:18px;color:#2F353C}
+
+/* kontakt - jedyna ciemna sekcja */
+.kontakt{background:var(--black);color:#fff}
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:stretch}
+.kontakt h2{margin-bottom:26px}
+.dane{display:grid;gap:0;border-top:1px solid #262C33}
+.dane a,.dane div{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #262C33;text-decoration:none;font-size:18px}
+.dane span{color:#8F9AA5;font-size:15px}
+.dane a:hover b{color:var(--cyan)}
+.dane b{font-weight:700;text-align:right}
+.mapa{min-height:380px;background:#11161C;position:relative;display:grid;place-items:center;color:#8F9AA5;font-size:15px}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.3)}
+.kontakt .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+footer{background:#000;color:#8F9AA5;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 30px;padding:26px 0}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer a{text-decoration:none}
+footer nav a:hover{color:#fff}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){
+  nav.menu{position:absolute;inset:100% 0 auto 0;background:#fff;border-bottom:4px solid var(--cyan);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;max-height:calc(100svh - 84px);overflow:auto}
+  nav.menu.otwarte{opacity:1;visibility:visible;transform:none}
+  nav.menu ul{flex-direction:column;gap:0;padding:8px 20px 18px}
+  nav.menu a{font-size:19px;padding:15px 4px;border-bottom:1px solid var(--line)}
+  nav.menu a::after{left:4px;right:auto;width:40px;bottom:-1px}
+  .burger{display:block}
+  .nag .tel{margin-left:auto}
+}
+@media (max-width:900px){
+  .naglowek{grid-template-columns:1fr;margin-bottom:34px}
+  .kafle{grid-template-columns:1fr 1fr}
+  .kafel.szer{grid-column:auto}
+  .zdalnie .wrap,.ludzie,.kontakt .wrap{grid-template-columns:1fr}
+  .referencje{grid-template-columns:1fr}
+  .top .kont .mail{display:none}
+}
+@media (max-width:700px){
+  body{font-size:16.5px}
+  .wrap{width:calc(100% - 32px)}
+  .top{font-size:13.5px}
+  .top .wrap{min-height:40px}
+  .top .zdalna b{display:none}
+  .top .zdalna{gap:8px}
+  .top .zdalna a{padding:4px 8px}
+  .top .kont .tel2{display:none}
+  .nag .wrap{height:68px;gap:10px}
+  .logo{width:158px}
+  .nag .tel{font-size:0;gap:0;width:46px;height:46px;justify-content:center;background:var(--black)}
+  .nag .tel .syg{color:var(--cyan);width:24px;height:20px}
+  nav.menu{max-height:calc(100svh - 68px)}
+  .hero{min-height:calc(100svh - 108px);align-items:flex-end}
+  .hero::before{background:linear-gradient(180deg,rgba(5,8,12,.55) 0%,rgba(5,8,12,.78) 42%,rgba(5,8,12,.95) 100%)}
+  .hero picture img{object-position:50% 40%}
+  .hero .fale{width:520px;right:-300px;top:24%;opacity:.45}
+  .hero .wrap{padding:44px 0 32px}
+  .hero h1{font-size:clamp(31px,8.6vw,40px)}
+  .hero h1 span{font-size:.56em;margin-top:12px}
+  .hero .lead{font-size:16px;margin-top:16px}
+  .hero .cta{margin-top:24px;gap:10px}
+  .hero .cta .btn{flex:1 1 100%;justify-content:center;padding:15px 18px}
+  .hero .obszar{display:none}
+  .kafle{grid-template-columns:1fr;gap:12px}
+  .kafel.duzy,.kafel.szer{grid-column:auto}
+  .kafel{min-height:0;padding:24px 22px}
+  .osoby{grid-template-columns:1fr}
+  .osoba:nth-child(odd){padding-right:0}
+  .cert{grid-template-columns:1fr 1fr}
+  .dane a,.dane div{font-size:16px}
+  .mapa{min-height:300px}
+  .naglowek .strzalki{display:none}
+}
+@media (min-width:701px) and (max-height:860px){
+  .hero .wrap{padding:44px 0 48px}
+  .hero h1{font-size:clamp(36px,4.6vw,58px)}
+  .hero .lead{margin-top:18px}
+  .hero .cta{margin-top:26px}
+  .hero .obszar{margin-top:28px;padding-top:16px}
+}
+@media (max-width:700px) and (max-height:700px){
+  .hero h1{font-size:29px}
+  .hero .lead{font-size:15px;margin-top:12px}
+  .hero .wrap{padding:28px 0 22px}
+  .hero .cta{margin-top:24px}
+  .hero .cta .btn{padding:13px 16px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="syg" viewBox="0 0 26 22"><circle cx="4" cy="11" r="3.2" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5.5a8 8 0 0 1 0 11"/><path d="M15 2.5a12.5 12.5 0 0 1 0 17"/><path d="M20 1.3a15 15 0 0 1 0 19.4"/></g></symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <div class="zdalna"><b>Pomoc zdalna - pobierz bezpłatnie:</b>
+      <a href="https://www.teamviewer.com/pl/pobierz/" rel="noopener">TeamViewer</a>
+      <a href="https://rustdesk.com/pl/" rel="noopener">RustDesk</a>
+    </div>
+    <div class="kont">
+      <a class="mail" href="mailto:kontakt@boostnet.pl">kontakt@boostnet.pl</a>
+      <a class="tel2" href="tel:+48665400003">665 400 003</a>
+      <a href="tel:+48756106183">75 610 61 83</a>
+    </div>
+  </div>
+</div>
+
+<header class="nag">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="BOOSTNET - strona główna">
+      <svg viewBox="0 0 300 84" role="img" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#00CAFD"/><stop offset=".7" stop-color="#00B4EE"/><stop offset="1" stop-color="#00A7D0" stop-opacity=".15"/></linearGradient></defs>
+        <path d="M78 6C36 8 4 22 3 42c-1 21 44 36 128 37 52 1 98-5 128-12-34 5-74 8-118 6C62 70 22 60 24 42 26 26 48 13 86 7z" fill="url(#lg)"/>
+        <text x="40" y="50" font-family="Archivo,sans-serif" font-style="italic" font-weight="800" font-size="31" fill="#232222" letter-spacing="-.5">Boost</text>
+        <text x="129" y="50" font-family="Archivo,sans-serif" font-style="italic" font-weight="900" font-size="31" fill="#00CAFD" stroke="#232222" stroke-width=".9" letter-spacing="-.5">NET</text>
+        <circle cx="205" cy="39" r="4.2" fill="#232222"/>
+        <g fill="none" stroke="#232222" stroke-width="3.4" stroke-linecap="round"><path d="M213 30a13 13 0 0 1 0 18"/><path d="M221 25a20 20 0 0 1 0 28"/><path d="M229 20a27 27 0 0 1 0 38"/></g>
+        <text x="241" y="50" font-family="Archivo,sans-serif" font-style="italic" font-weight="800" font-size="31" fill="#232222">pl</text>
+        <path d="M134 54l9 4-3.6 1.4 3.4 4.2-1.6 1.2-3.3-4.2-2 3.2z" fill="#232222"/>
+      </svg>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu główne">
+      <ul>
+        <li><a href="./" aria-current="page">Start</a></li>
+        <li><a href="#o-nas">O nas</a></li>
+        <li><a href="#uslugi">Usługi informatyczne</a></li>
+        <li><a href="#uslugi">Cennik</a></li>
+        <li><a href="#uslugi">Szkolenia</a></li>
+        <li><a href="#realizacje">Realizacje i referencje</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="tel" href="tel:+48756106183" aria-label="Zadzwoń: 75 610 61 83"><svg class="syg"><use href="#syg"/></svg>75 610 61 83</a>
+    <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <picture>
+    <source media="(max-width: 700px)" srcset="img/hero-tel-720.webp 720w, img/hero-tel-1080.webp 1080w" sizes="100vw">
+    <img src="img/hero-1920.webp" srcset="img/hero-800.webp 800w, img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1702" alt="Przełącznik sieciowy w szafie rack z kablami LAN i światłowodowymi" fetchpriority="high">
+  </picture>
+  <svg class="fale" viewBox="0 0 880 880" aria-hidden="true">
+    <path class="p1" d="M330 300a200 200 0 0 1 0 280"/>
+    <path class="p2" d="M410 210a320 320 0 0 1 0 460"/>
+    <path class="p3" d="M490 120a440 440 0 0 1 0 640"/>
+    <path class="p4" d="M570 30a560 560 0 0 1 0 820"/>
+  </svg>
+  <div class="wrap">
+    <h1>Obsługa informatyczna firm w Jeleniej Górze<span>Sieć, monitoring i komputery, które po prostu działają</span></h1>
+    <p class="lead">Utrzymujemy infrastrukturę IT w firmach lokalnie i zdalnie: od serwerów, przez sieci LAN/WiFi i monitoring CCTV, po komputer na biurku. Większość problemów rozwiązujemy bez wizyty, przez pomoc zdalną.</p>
+    <div class="cta">
+      <a class="btn btn-cyan" href="tel:+48756106183"><svg class="syg"><use href="#syg"/></svg>Zadzwoń: 75 610 61 83</a>
+      <a class="btn btn-line" href="#zdalnie">Pomoc zdalna krok po kroku</a>
+    </div>
+    <p class="obszar"><span><b>12 lat</b> doświadczenia</span><span>Jelenia Góra, Karpacz, Szklarska Poręba, Kowary</span><span>firmy i klienci indywidualni</span></p>
+  </div>
+</section>
+
+<section class="sekcja" id="uslugi">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Usługi informatyczne<svg class="syg" aria-hidden="true"><use href="#syg"/></svg></h2>
+      <p>Dbamy o bezpieczeństwo sieci i danych oraz stabilną pracę środowisk IT. Pracujemy na sprzęcie DELL, Ubiquiti, MikroTik, DrayTek i Dahua.</p>
+    </div>
+    <div class="kafle">
+      <article class="kafel duzy">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>01</div>
+        <h3>Obsługa informatyczna firm</h3>
+        <p>Stała opieka nad komputerami, siecią i serwerami w Państwa firmie: na miejscu i zdalnie, z dyżurami. Doradzamy przy wyborze sprzętu i oprogramowania, prowadzimy kopie bezpieczeństwa i bazy danych MS SQL i MySQL, serwisujemy programy INSERT, SKP, SOHO i SOGA.</p>
+      </article>
+      <article class="kafel">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>02</div>
+        <h3>Sieci LAN, WiFi, VPN</h3>
+        <ul><li>kompletne instalacje sieci</li><li>serwery DELL, NAS Synology i QNAP</li><li>montaż i serwis</li></ul>
+      </article>
+      <article class="kafel">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>03</div>
+        <h3>Monitoring CCTV</h3>
+        <ul><li>kamery IP Full HD do 4K, HDCVI, AHD, TVI</li><li>Dahua z rozwiązaniami AI</li><li>podgląd na telefonie i tablecie</li></ul>
+      </article>
+      <article class="kafel">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>04</div>
+        <h3>Serwis komputerowy</h3>
+        <ul><li>laptopy i komputery stacjonarne</li><li>serwery RACK i NAS</li><li>sprzęt sieciowy</li></ul>
+      </article>
+      <article class="kafel">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>05</div>
+        <h3>Internet DSL</h3>
+        <ul><li>bez limitu danych, 30-500 Mbit/s</li><li>umowa z miesięcznym wypowiedzeniem</li><li>od 35 zł netto miesięcznie</li></ul>
+      </article>
+      <article class="kafel">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>06</div>
+        <h3>Odzyskiwanie danych</h3>
+        <ul><li>dyski HDD, pendrive'y, karty</li><li>płyty CD i DVD</li><li>kopie bezpieczeństwa na przyszłość</li></ul>
+      </article>
+      <article class="kafel szer">
+        <div class="nr"><svg class="syg"><use href="#syg"/></svg>07</div>
+        <h3>Szkolenia</h3>
+        <ul><li>obsługa komputera i pakietu Office</li><li>bezpieczeństwo pracy w sieci</li><li>indywidualne, grupowe, dla seniorów</li></ul>
+      </article>
+    </div>
+    <p class="nie">Nie serwisujemy drukarek, urządzeń Apple, telefonów, tabletów ani nawigacji.</p>
+  </div>
+</section>
+
+<section class="zdalnie" id="zdalnie">
+  <svg class="fale2" viewBox="0 0 520 520" aria-hidden="true"><path d="M140 160a130 130 0 0 1 0 200"/><path d="M220 90a230 230 0 0 1 0 340"/><path d="M300 20a330 330 0 0 1 0 480"/></svg>
+  <div class="wrap">
+    <div>
+      <h2>Problem z komputerem? Zwykle pomożemy zdalnie</h2>
+      <p>Większość usterek komputera, sprzętu i oprogramowania rozwiązujemy przez internet, bez czekania na wizytę. Wystarczy działające połączenie z internetem i jeden mały program.</p>
+    </div>
+    <div class="kroki">
+      <div class="krok"><b>Zadzwoń</b><a href="tel:+48756106183">75 610 61 83</a> albo <a href="tel:+48665400003">665 400 003</a></div>
+      <div class="krok"><b>Pobierz program</b><a href="https://www.teamviewer.com/pl/pobierz/" rel="noopener">TeamViewer</a> lub <a href="https://rustdesk.com/pl/" rel="noopener">RustDesk</a>, bezpłatnie</div>
+      <div class="krok"><b>Podaj nam kod z ekranu</b>łączymy się i naprawiamy, a Ty widzisz każdy ruch</div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja realizacje" id="realizacje">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Realizacje</h2>
+      <div class="strzalki">
+        <button type="button" data-kier="-1" aria-label="Poprzednie"><svg viewBox="0 0 20 20"><path d="M13 3L6 10l7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+        <button type="button" data-kier="1" aria-label="Następne"><svg viewBox="0 0 20 20"><path d="M7 3l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+      </div>
+    </div>
+    <div class="tor" id="tor">
+      <article class="karta"><div class="fot"><img src="img/bikepark.webp" width="692" height="643" loading="lazy" alt="Maszt z kamerą i panelami słonecznymi w Bike Parku"></div><div class="opis"><h3>Autonomiczny monitoring z przesyłem 5G</h3><p class="gdzie">Bike Park, Osiedle Czarne, Jelenia Góra</p></div></article>
+      <article class="karta"><div class="fot"><img src="img/nr.webp" width="894" height="587" loading="lazy" alt="Panel sygnalizacji zajętości przy drzwiach w galerii handlowej"></div><div class="opis"><h3>Sterowanie domofonowe i otwieranie drzwi z sygnalizacją</h3><p class="gdzie">Galeria Nowy Rynek, Jelenia Góra</p></div></article>
+      <article class="karta"><div class="fot"><img src="img/podgorzyn.webp" width="693" height="587" loading="lazy" alt="Montaż kamery na słupie przy skrzyżowaniu"></div><div class="opis"><h3>Monitoring skrzyżowania i placu zabaw</h3><p class="gdzie">Gmina Podgórzyn</p></div></article>
+      <article class="karta"><div class="fot"><img src="img/wlen.webp" width="724" height="629" loading="lazy" alt="Kamera monitoringu zamontowana na zamku"></div><div class="opis"><h3>Instalacja monitoringu</h3><p class="gdzie">Zamek Książęcy, Wleń</p></div></article>
+    </div>
+    <div class="referencje">
+      <h3>Zaufali nam także</h3>
+      <ul>
+        <li>Hotel Gołębiewski, Karpacz</li><li>Hotel Aqua, Szklarska Poręba</li><li>Galeria Sudecka, Jelenia Góra</li><li>Magazyny Rivista, Kowary</li><li>ZGKIM, Jelenia Góra</li><li>Hotel Czarny Kamień, Szklarska Poręba</li><li>Meinert, Jelenia Góra</li><li>LingeMann, Jelenia Góra</li><li>Ośrodek Nowa Nadzieja, Janowice Wielkie</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja" id="o-nas">
+  <div class="wrap ludzie">
+    <div>
+      <h2>Z pasji do technologii IT</h2>
+      <div class="tekst" style="margin-top:26px">
+        <p>Naszym głównym celem jest utrzymanie infrastruktury IT w firmach, lokalnie i zdalnie. Specjalizujemy się w sieciach LAN, WiFi, WAN i VPN, serwisie sprzętu i oprogramowania oraz rozwiązaniach serwerowych.</p>
+        <p>Instalujemy systemy monitoringu IP marki Dahua z rozwiązaniami AI, a nasze kwalifikacje potwierdzają certyfikaty producentów.</p>
+      </div>
+      <div class="sprzet">
+        <p>Pracujemy na sprzęcie:</p>
+        <div class="marki"><span>DELL</span><span>Ubiquiti</span><span>MikroTik</span><span>DrayTek</span><span>Dahua</span><span>Synology</span><span>QNAP</span></div>
+      </div>
+      <div class="cert">
+        <figure><img src="img/dahua.webp" width="1270" height="899" loading="lazy" alt="Certyfikat Dahua Advanced Training IP Solution"><figcaption>Dahua Advanced Training IP Solution</figcaption></figure>
+        <figure><img src="img/mtcre.webp" width="563" height="803" loading="lazy" alt="Certyfikat MikroTik MTCRE"><figcaption>MikroTik MTCRE</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:24px">Nasz zespół</h2>
+      <div class="osoby">
+        <div class="osoba"><b>inż. Grzegorz Bednarski</b><span>Właściciel, administrator sieci i serwerów</span></div>
+        <div class="osoba"><b>mgr Sławomir Meredyk</b><span>Kierownik serwisu, informatyk i programista</span></div>
+        <div class="osoba"><b>mgr inż. Wiesław Janicki</b><span>Informatyk, programista JavaScript i PHP</span></div>
+        <div class="osoba"><b>mgr Jacek Iwanek</b><span>Instalator infrastruktury LAN i CCTV</span></div>
+        <div class="osoba"><b>inż. Mariusz Sokołowski</b><span>Serwisant sprzętu IT i oprogramowania</span></div>
+        <div class="osoba"><b>Dołącz do nas</b><span>Wyślij CV na kontakt@boostnet.pl</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja kontakt" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2>Potrzebujesz pomocy? Skontaktuj się z nami</h2>
+      <div class="dane">
+        <a href="tel:+48756106183"><span>Biuro</span><b>75 610 61 83</b></a>
+        <a href="tel:+48665400003"><span>Telefon komórkowy</span><b>665 400 003</b></a>
+        <a href="mailto:kontakt@boostnet.pl"><span>E-mail</span><b>kontakt@boostnet.pl</b></a>
+        <div><span>Adres</span><b>ul. Leśna 15h<br>58-521 Jeżów Sudecki</b></div>
+        <a href="https://www.facebook.com/boostnet.serwis" rel="noopener"><span>Facebook</span><b>boostnet.serwis</b></a>
+      </div>
+      <div class="cta"><a class="btn btn-cyan" href="tel:+48756106183"><svg class="syg"><use href="#syg"/></svg>Zadzwoń teraz</a></div>
+    </div>
+    <div class="mapa" id="mapa" data-src="https://www.google.com/maps?q=Le%C5%9Bna+15h,+58-521+Je%C5%BC%C3%B3w+Sudecki&amp;output=embed">Mapa dojazdu</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>BOOSTNET Usługi Informatyczne Sp. z o.o. &copy; <span id="rok">2026</span></span>
+    <nav aria-label="Stopka"><a href="#uslugi">Usługi</a><a href="#realizacje">Realizacje</a><a href="#o-nas">O nas</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=boostnet.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otwarte');b.setAttribute('aria-expanded','false')}});
+  document.getElementById('rok').textContent=new Date().getFullYear();
+  var t=document.getElementById('tor');
+  document.querySelectorAll('.strzalki button').forEach(function(x){x.addEventListener('click',function(){var k=t.querySelector('.karta');t.scrollBy({left:(k.offsetWidth+18)*+x.dataset.kier,behavior:'smooth'})})});
+  var d=false,sx=0,sl=0,ruch=0;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;ruch=0;sx=e.clientX;sl=t.scrollLeft;t.classList.add('ciag')});
+  window.addEventListener('pointermove',function(e){if(!d)return;ruch=e.clientX-sx;t.scrollLeft=sl-ruch});
+  window.addEventListener('pointerup',function(){if(!d)return;d=false;t.classList.remove('ciag')});
+  var mp=document.getElementById('mapa');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(en,o){if(en[0].isIntersecting){var f=document.createElement('iframe');f.src=mp.dataset.src;f.title='Mapa dojazdu: ul. Leśna 15h, Jeżów Sudecki';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mp.textContent='';mp.appendChild(f);o.disconnect()}},{rootMargin:'300px'}).observe(mp)}
+})();
+</script>
+</body>
+</html>
